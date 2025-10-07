@@ -1,1 +1,0 @@
-# Mypage2025G2Github
